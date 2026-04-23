@@ -25,7 +25,7 @@ All configurations, hyperparameters, and dataset settings are managed within the
 bash run_main.sh
 ```
 
-This script will automatically execute the main `main.py` script for each sub-datasets.
+This script will automatically execute the main script `main.py` for each sub-dataset.
 
 ## Citation
 
